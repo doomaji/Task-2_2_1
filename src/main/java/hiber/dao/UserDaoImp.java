@@ -26,4 +26,13 @@ public class UserDaoImp implements UserDao {
       return query.getResultList();
    }
 
+   @Override
+   public User getUserByCar(String model, int series) {
+       return (User) sessionFactory.getCurrentSession()
+               .createQuery("FROM User u WHERE u.car.model = :model AND u.car.series = :series")
+               .setParameter("model", model)
+               .setParameter("series", series)
+               .uniqueResult();
+    }
+
 }
