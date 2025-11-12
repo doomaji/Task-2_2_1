@@ -31,6 +31,10 @@ public class User {
       this.email = email;
    }
 
+   public String toString() {
+       return firstName + " " + lastName;
+   }
+
    public Long getId() {
       return id;
    }

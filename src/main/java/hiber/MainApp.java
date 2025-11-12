@@ -30,7 +30,7 @@ public class MainApp {
       user1.setCar(car1); user2.setCar(car2); user3.setCar(car3); user4.setCar(car4); user5.setCar(car5);
       userService.add(user1); userService.add(user2); userService.add(user3); userService.add(user4); userService.add(user5);
 
-      System.out.println(userService.getUserByCar("Dodge", 1956));
+      System.out.println("User with this car:" + userService.getUserByCar("Dodge", 1956));
 
 //      userService.add(new User("User1", "Lastname1", "user1@mail.ru"));
 //      userService.add(new User("User2", "Lastname2", "user2@mail.ru"));
